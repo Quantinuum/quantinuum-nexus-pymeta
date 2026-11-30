@@ -1332,7 +1332,7 @@ wheels = [
 
 [[package]]
 name = "qnexus"
-version = "0.51.4"
+version = "0.52.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "click" },
@@ -1347,11 +1347,12 @@ dependencies = [
     { name = "pytket" },
     { name = "quantinuum-schemas" },
     { name = "rich" },
+    { name = "selene-formats" },
     { name = "websockets" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/8e/18/e6a5f57fa2fcb185066f339e3ce870890cf81cf134b8aa62589b3309f401/qnexus-0.51.4.tar.gz", hash = "sha256:d380c4f1f2e82d50e9d8232dc111fd6f7226436d8aa7ff214e47ddac5889e372", size = 426656, upload-time = "2026-11-09T18:03:42.422Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/75/cd/a7aaeed91f0119a63ef720faaac41f7e8c49fa9497d69602252016664170/qnexus-0.52.0.tar.gz", hash = "sha256:8a7bfaa34149403dc8b15e9e5162ccb9f385c59c9805a4c8735d21932696488a", size = 457190, upload-time = "2026-11-30T16:23:49.338Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9b/20/cc3c9815cccd02377fff6d5927c609c2d2a3929a84a97bc25822051366f4/qnexus-0.51.4-py3-none-any.whl", hash = "sha256:97139e3a14d3d857696c969fc16757e154f0d909fb931af6fa40518088aedf45", size = 84589, upload-time = "2026-11-09T18:03:40.956Z" },
+    { url = "https://files.pythonhosted.org/packages/8f/03/d3fa5c9d5d964039229d57dd41043d731cc97fff8cdceff320bfe7b79dba/qnexus-0.52.0-py3-none-any.whl", hash = "sha256:87e331cf5d7208913c23c678776a1ef29ce492d162e7e5edec542fcc6f8ab9ed", size = 83545, upload-time = "2026-11-30T16:23:47.99Z" },
 ]
 
 [[package]]
@@ -1408,7 +1409,7 @@ requires-dist = [
     { name = "hugr", specifier = "==0.18.8" },
     { name = "hugr-qir", specifier = "==0.4.0" },
     { name = "pytket", specifier = "==2.18.5" },
-    { name = "qnexus", specifier = "==0.51.4" },
+    { name = "qnexus", specifier = "==0.52.0" },
     { name = "quantinuum-qircheck", specifier = "==0.9.0" },
     { name = "quantinuum-schemas", specifier = "==8.1.1" },
     { name = "qwasm", specifier = "==1.0.1" },
