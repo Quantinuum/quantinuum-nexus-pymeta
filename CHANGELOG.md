@@ -1,5 +1,12 @@
 # Changelog
 
+## [26.1.2](https://github.com/Quantinuum/quantinuum-nexus-pymeta/compare/v26.1.1...v26.1.2) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update dependency zixy to v0.4.5 ([#61](https://github.com/Quantinuum/quantinuum-nexus-pymeta/issues/61)) ([1477aba](https://github.com/Quantinuum/quantinuum-nexus-pymeta/commit/1477abaebe6a5432d32c2285bb6e32244d414bfd))
+
 ## [26.1.1](https://github.com/Quantinuum/quantinuum-nexus-pymeta/compare/v26.1.0...v26.1.1) (2026-11-25)
 
 
