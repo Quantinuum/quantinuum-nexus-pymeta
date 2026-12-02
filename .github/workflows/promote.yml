@@ -38,7 +38,7 @@ jobs:
           python-version: '3.12'
       - uses: astral-sh/setup-uv@v10.4.0
         with:
-          version: '0.13.10'
+          version: '0.13.12'
       - name: Open or update the release series promotion PR
         env:
           GH_TOKEN: ${{ secrets.HUGRBOT_PAT }}
