@@ -89,7 +89,7 @@ open until `main` returns to a beta channel. Tooling-only updates, such as
 workflow actions and uv, are not held. Renovate rebases automerging
 updates when `main` changes; for the others, check their boxes (or the box to
 rebase all open PRs) in the Dependency Dashboard so CI runs again. Other PRs,
-and release branches, are unaffected. CI also rejects a PR that makes
+and release branches, are unaffected. CI also rejects a PR into `main` that makes
 `.github/preview.json` invalid or returns a series to beta after its first RC.
 
 On a release branch, CI keeps an unreleased `.0` identical to its selected RC:
