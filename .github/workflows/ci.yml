@@ -65,8 +65,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: uv run --locked --only-group automation python scripts/dependency_freeze.py
+      # preview.json is only read from main; release branches keep a stale copy.
       - name: Check the preview selection
-        if: github.event_name == 'pull_request' || github.event_name == 'merge_group'
+        if: >-
+          (github.event_name == 'pull_request' && github.base_ref == 'main')
+          || (github.event_name == 'merge_group' && github.event.merge_group.base_ref == 'refs/heads/main')
         env:
           GH_TOKEN: ${{ github.token }}
         run: uv run --locked --only-group automation python scripts/release_series.py check-preview
