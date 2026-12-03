@@ -1,5 +1,12 @@
 # Changelog
 
+## [26.1.3](https://github.com/Quantinuum/quantinuum-nexus-pymeta/compare/v26.1.2...v26.1.3) (2026-12-03)
+
+
+### Bug Fixes
+
+* **deps:** update dependency tket to v0.15.17 ([#73](https://github.com/Quantinuum/quantinuum-nexus-pymeta/issues/73)) ([35184be](https://github.com/Quantinuum/quantinuum-nexus-pymeta/commit/35184be276d346919ac2795f0a9c09bb22fdd9d7))
+
 ## [26.1.2](https://github.com/Quantinuum/quantinuum-nexus-pymeta/compare/v26.1.1...v26.1.2) (2026-11-30)
 
 
