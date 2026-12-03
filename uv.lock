@@ -1198,7 +1198,7 @@ requires-dist = [
     { name = "selene-formats", specifier = "==0.2.0" },
     { name = "selene-hugr-qis-compiler", specifier = "==0.5.3" },
     { name = "selene-sim", specifier = "==0.3.8" },
-    { name = "tket", specifier = "==0.15.16" },
+    { name = "tket", specifier = "==0.15.17" },
     { name = "tket-eccs", specifier = "==0.6.0" },
     { name = "tket-exts", specifier = "==0.14.3" },
     { name = "zixy", specifier = "==0.4.5" },
@@ -1449,20 +1449,20 @@ wheels = [
 
 [[package]]
 name = "tket"
-version = "0.15.16"
+version = "0.15.17"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "hugr" },
     { name = "tket-eccs" },
     { name = "tket-exts" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/79/89/dcec361481b159ef8aa987eb47b70363e5feaf4f623496b26944ab801903/tket-0.15.16.tar.gz", hash = "sha256:e489a135d268ec3ffe26dfc7666b227657030cc8acfa88c9eaf1cc9cb1ff4e09", size = 891283, upload-time = "2026-11-24T18:06:01.417Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/50/f2/a114bb038c480979436645aef46365e57504da0a54f4f59272ef3f0349b3/tket-0.15.17.tar.gz", hash = "sha256:1135695e995f8de381738a36f99ade75030f5ea7fa8e3f04c27e6acaa3b52e58", size = 892334, upload-time = "2026-12-02T19:02:28.27Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/57/da/d9731589b1ab15bb654e9e866efcbf7591f623377a2e9ff7540b156f3e22/tket-0.15.16-cp310-abi3-macosx_11_0_arm64.whl", hash = "sha256:b42ec39b8bcd102c65e7dfdfea1d2a90e7fe8d99a91daf9541c22684cc3782d6", size = 12067366, upload-time = "2026-11-24T18:05:47.212Z" },
-    { url = "https://files.pythonhosted.org/packages/11/e1/7d0475451ab0190bcc640d31b6fe133abb4d0944ab5009cbf2527c338f3b/tket-0.15.16-cp310-abi3-macosx_11_0_x86_64.whl", hash = "sha256:02723c42764460ca49b9f8255073dde4cb49a76945b167bfca8f6b9b00b7d023", size = 13268050, upload-time = "2026-11-24T18:05:50.314Z" },
-    { url = "https://files.pythonhosted.org/packages/28/91/418370d42eabab291eb1c3bf4eb77aabe4fd5b217ecda39434e1c2c1ce4a/tket-0.15.16-cp310-abi3-manylinux_2_28_aarch64.whl", hash = "sha256:b75c0c2ea9a0de57fe8ab876ce7a50277cbd14e41531b9da4d9966824e653de1", size = 14305715, upload-time = "2026-11-24T18:05:53.784Z" },
-    { url = "https://files.pythonhosted.org/packages/f3/5d/c6b83b451dbe3511774aa9dd11c377bc00556ab3182d13ebb5d1c2fc34d7/tket-0.15.16-cp310-abi3-manylinux_2_28_x86_64.whl", hash = "sha256:2b51de1abab04b015f546c9205dc35fd899fa7d058e5083df88f700c82bcfa67", size = 15611381, upload-time = "2026-11-24T18:05:56.693Z" },
-    { url = "https://files.pythonhosted.org/packages/fd/2c/28598fd9616eca0744d6aa65176728aaef4f2e4e98909408f94e74741344/tket-0.15.16-cp310-abi3-win_amd64.whl", hash = "sha256:5fbce59a2b29d3c097ec663352e9fe88ad553e508ecb8435f53f79eaa02342c7", size = 12243048, upload-time = "2026-11-24T18:05:59.35Z" },
+    { url = "https://files.pythonhosted.org/packages/af/be/28e6153c7c3b73b046599f05a333a54204ae033099dc43443fe58c37a4ba/tket-0.15.17-cp310-abi3-macosx_11_0_arm64.whl", hash = "sha256:7a21d9822c0e78e00443349ceedd32d8757df0637ddc3e5768701c5bf6bbbdeb", size = 12082639, upload-time = "2026-12-02T19:02:13.213Z" },
+    { url = "https://files.pythonhosted.org/packages/f9/d9/ff5218e55a307d51b2316ad814169c90336f64a7eec0236c078304e8005b/tket-0.15.17-cp310-abi3-macosx_11_0_x86_64.whl", hash = "sha256:7bcd6dacbb05e4083a81da5bdde8f2009b1247a1721bd00ae4895908215d7619", size = 13342224, upload-time = "2026-12-02T19:02:15.941Z" },
+    { url = "https://files.pythonhosted.org/packages/9a/b0/7ede5983eb9d367c4022a5011a1ca3be91ccc97b9fc7b4b5c3932ebcd9c7/tket-0.15.17-cp310-abi3-manylinux_2_28_aarch64.whl", hash = "sha256:74fd14970b3721acf82af96d958c37670fec76ab3ef74cd7639d00e7c4713ab9", size = 14279469, upload-time = "2026-12-02T19:02:19.226Z" },
+    { url = "https://files.pythonhosted.org/packages/62/ab/9e1a22f8e204d61dca17f8470746b810961fd9834c95f52958160ca82479/tket-0.15.17-cp310-abi3-manylinux_2_28_x86_64.whl", hash = "sha256:1211e8d0131b127de3d8b3913bbc77f6aaf4dbfac270825e94e72166def97937", size = 15606355, upload-time = "2026-12-02T19:02:22.02Z" },
+    { url = "https://files.pythonhosted.org/packages/68/8d/828179d13a49264ea48730ceefd992cf5d6fd7996eba1f0f52c56029e74d/tket-0.15.17-cp310-abi3-win_amd64.whl", hash = "sha256:44e61cec18fe990a796983f5a88c07f73937a9fcb34e790b2be00226dbb8f82b", size = 12286959, upload-time = "2026-12-02T19:02:24.973Z" },
 ]
 
 [package.optional-dependencies]

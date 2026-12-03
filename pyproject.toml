@@ -24,7 +24,7 @@ dependencies = [
     "selene-core==0.3.4",
     "selene-formats==0.2.0",
     "selene-hugr-qis-compiler==0.5.3",
-    "tket==0.15.16",
+    "tket==0.15.17",
     "tket-eccs==0.6.0",
     "tket-exts==0.14.3",
     "zixy==0.4.5",
