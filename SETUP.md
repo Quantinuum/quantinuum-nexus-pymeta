@@ -142,6 +142,17 @@ as a consumer would, independently of the development lockfile. A third
 environment installs the exported `pylock.toml` followed by the wheel without
 dependencies, checking that the release lock file is complete and consistent.
 
+uv ignores upper bounds in dependencies' `Requires-Python`, so these checks
+alone would accept a package that pip refuses to install on a supported Python
+version. The tests therefore also fail when any installed package's
+`Requires-Python` excludes a supported CPython minor version, and install the
+wheel with pip in a fourth environment followed by `pip check`. A package that
+cannot be fixed before a release can be listed by its exact `name==version` in
+`REQUIRES_PYTHON_EXCEPTIONS` in `scripts/check_install.py`, with a link to the
+upstream fix; the pip installation is then skipped on the Python versions it
+excludes. The check fails once a listed version is no longer installed, so the
+entry must be removed when the pin moves to a fixed release.
+
 GitHub CI runs on pull requests, the merge queue, explicit workflow dispatches,
 and tagged-release validation. Script tests and the lockfile check run once on Ubuntu/Python 3.12,
 matching the automation workflows. To limit runner usage, installation is tested
