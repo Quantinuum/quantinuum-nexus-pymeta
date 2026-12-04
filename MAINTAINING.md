@@ -36,6 +36,14 @@ component, pin it and any new Quantinuum packages it pulls in, list them in the
 README, then run `just lock`. When a Renovate update introduces a new Quantinuum
 dependency, push the missing pin and README entry to the Renovate branch.
 
+The installation checks also fail when a package's `Requires-Python` excludes a
+supported Python version, because pip then cannot install the SDK there (uv
+ignores such upper bounds). Ask the package's maintainers to widen it; until a
+fixed version is pinned, list the exact `name==version` in
+`REQUIRES_PYTHON_EXCEPTIONS` in `scripts/check_install.py` with a link to the
+fix. Remove the entry when the pin moves on; the check fails while a listed
+version is no longer installed.
+
 ### Dependency updates with Renovate
 
 [Renovate](https://docs.renovatebot.com/) proposes dependency updates, as
