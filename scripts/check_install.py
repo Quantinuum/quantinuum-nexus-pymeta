@@ -32,11 +32,7 @@ SOURCE_VARIABLES = (
 # as exact name==version pins with the upstream fix. pip refuses to install them
 # on the excluded versions; uv ignores Requires-Python upper bounds and installs
 # them anyway. Remove an entry once the pin moves to a fixed version.
-REQUIRES_PYTHON_EXCEPTIONS = {
-    "quantinuum-qircheck==0.9.0": (
-        "https://github.com/Quantinuum/quantinuum-qircheck/pull/51"
-    ),
-}
+REQUIRES_PYTHON_EXCEPTIONS: dict[str, str] = {}
 
 
 def check_installed() -> None:
