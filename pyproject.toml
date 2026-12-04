@@ -10,8 +10,8 @@ readme = "README.md"
 requires-python = ">=3.12,<3.15"
 dependencies = [
     # SDK components
-    "guppylang==1.2.4",
-    "guppyft==0.7.1",
+    "guppylang==1.2.5",
+    "guppyft==0.7.2",
     "guppyalgos==0.2.0",
     "selene-sim==0.3.8",
     "pytket==2.18.5",
@@ -19,17 +19,17 @@ dependencies = [
     "tierkreis==3.1.0",
     "hugr-qir==0.4.1",
     # Supporting Quantinuum packages required by the components
-    "guppylang-internals==1.2.4",
-    "hugr==0.18.8",
-    "quantinuum-qircheck==0.9.1",
+    "guppylang-internals==1.2.5",
+    "hugr==0.18.9",
+    "quantinuum-qircheck==0.10.0",
     "quantinuum-schemas==8.1.1",
     "qwasm==1.0.1",
     "selene-core==0.3.4",
     "selene-formats==0.2.0",
     "selene-hugr-qis-compiler==0.5.3",
-    "tket==0.15.17",
+    "tket==0.15.18",
     "tket-eccs==0.6.0",
-    "tket-exts==0.14.3",
+    "tket-exts==0.14.4",
     "zixy==0.4.5",
 ]
 
