@@ -18,15 +18,15 @@ dependencies = [
     "qnexus==0.51.4",
     # Supporting Quantinuum packages required by the components
     "guppylang-internals==1.1.5",
-    "hugr==0.18.8",
+    "hugr==0.18.9",
     "quantinuum-schemas==8.1.1",
     "qwasm==1.0.1",
     "selene-core==0.3.4",
     "selene-formats==0.2.0",
     "selene-hugr-qis-compiler==0.5.3",
-    "tket==0.15.17",
+    "tket==0.15.18",
     "tket-eccs==0.6.0",
-    "tket-exts==0.14.3",
+    "tket-exts==0.14.4",
     "zixy==0.4.5",
 ]
 
