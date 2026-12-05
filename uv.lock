@@ -179,7 +179,7 @@ wheels = [
 
 [[package]]
 name = "guppylang"
-version = "1.1.5"
+version = "1.2.5"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "guppylang-internals" },
@@ -188,16 +188,15 @@ dependencies = [
     { name = "selene-hugr-qis-compiler" },
     { name = "selene-sim" },
     { name = "tqdm" },
-    { name = "types-tqdm" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/f0/c4/9562b3c16a56731e6600e776ae3f1aa092b868de4c3a1a1073f907f19e0d/guppylang-1.1.5.tar.gz", hash = "sha256:6cfb21f2b7429ee77b73d6e42d871764ddbbb416a5b9273e6f23fbfc32209153", size = 100656, upload-time = "2026-11-11T14:51:51.98Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/36/ef/84e93a4d05c74ccf40b490cc9c1c996a79eb5704eb6cb0b1886f9950b9b7/guppylang-1.2.5.tar.gz", hash = "sha256:4ef51ebe34981a3ef6b43f8b430a8051fd535a079e8f339007cf64e15d032907", size = 105627, upload-time = "2026-12-04T13:17:23.667Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/48/40/d988e6242c11153f9922bd0c20e8eb9bc799db23099053d3e4f729733986/guppylang-1.1.5-py3-none-any.whl", hash = "sha256:b308ca156b3b2d2d5fec4305173174a7437aebec095d6e2471931675ceed1762", size = 97077, upload-time = "2026-11-11T14:51:50.48Z" },
+    { url = "https://files.pythonhosted.org/packages/94/38/c36f45e605caf52cc52f0679579f4681746ad586680ace2fdc2933167f10/guppylang-1.2.5-py3-none-any.whl", hash = "sha256:c3ea50d2135e8ae0f0f721fc7a23b1c56e07c2d6535e385c54905cf7753f5690", size = 100540, upload-time = "2026-12-04T13:17:22.121Z" },
 ]
 
 [[package]]
 name = "guppylang-internals"
-version = "1.1.5"
+version = "1.2.5"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "hugr" },
@@ -208,9 +207,9 @@ dependencies = [
     { name = "typing-extensions" },
     { name = "wasmtime" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b6/73/fee994e3744b824c32f1752de8647df35c0a30d10dddc2f1fa115c15851e/guppylang_internals-1.1.5.tar.gz", hash = "sha256:571764bf2b153c0a5757aa8ed0f102cefda086438e7813c89ce93a22121e13e5", size = 274741, upload-time = "2026-11-11T14:52:15.638Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/91/2c/e1c9732fbad552cf88e88ae0b6563305c531122b463c53ea2b2dcbc785a4/guppylang_internals-1.2.5.tar.gz", hash = "sha256:f6b67395b4380c424c77bfcec327a55ebbb7a320e9261f2e5e7c73f5f7ad2df8", size = 289612, upload-time = "2026-12-04T13:16:03.351Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a9/9f/ad798e97ada3f0d1f515ccc4b2d962247643fc24e02f19fc6f5650376f5d/guppylang_internals-1.1.5-py3-none-any.whl", hash = "sha256:0f7c273b8cc0e634ac188f5440b1c22f10782868eeeb0d102acee15e2cce6543", size = 332848, upload-time = "2026-11-11T14:52:13.921Z" },
+    { url = "https://files.pythonhosted.org/packages/f7/00/495151820f8932bbba8377f5d376df385e49fce044d25a0582dd7fba0d62/guppylang_internals-1.2.5-py3-none-any.whl", hash = "sha256:cbe509cfc93f21c1486c59ff4cbfe5b73db1167c3a651232555db810d919e380", size = 347158, upload-time = "2026-12-04T13:16:01.584Z" },
 ]
 
 [[package]]
@@ -1187,8 +1186,8 @@ dev = [
 requires-dist = [
     { name = "guppyalgos", specifier = "==0.2.0" },
     { name = "guppyft", specifier = "==0.4.0" },
-    { name = "guppylang", specifier = "==1.1.5" },
-    { name = "guppylang-internals", specifier = "==1.1.5" },
+    { name = "guppylang", specifier = "==1.2.5" },
+    { name = "guppylang-internals", specifier = "==1.2.5" },
     { name = "hugr", specifier = "==0.18.9" },
     { name = "pytket", specifier = "==2.18.5" },
     { name = "qnexus", specifier = "==0.51.4" },
@@ -1510,15 +1509,6 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/ee/9f/c5201d42a484c061e528825fc8e2d565f5abd50a4ced6fb7d29c4ec99b2b/truststore-0.10.5.tar.gz", hash = "sha256:30d36967ccaded5cbb38d602c433f53600036c79d502f4533a49b60a03bbefcd", size = 28091, upload-time = "2026-10-12T22:27:31.808Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/51/e9/3a7820be2bb0fe53b6bc9c3be26d3d1158004e4c3ab953aa6840b955b1e9/truststore-0.10.5-py3-none-any.whl", hash = "sha256:9aaaedaefaf06d8b206278cf8b5012bc897f485a874503501e12d776df78951c", size = 19017, upload-time = "2026-10-12T22:27:30.377Z" },
-]
-
-[[package]]
-name = "types-tqdm"
-version = "4.70.0.20261122"
-source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/96/be/d7d285ee602365302e83d16aa146496486873c61c95ff43ebacd70d58f35/types_tqdm-4.70.0.20261122.tar.gz", hash = "sha256:f2c4ac5e043ee54d73cd1abc3f111dc7a2ab9ee717eb593b8e7330c326c3e61a", size = 19659, upload-time = "2026-11-22T08:58:22.257Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/3a/ef/00233066db8f645839c00ea2626d11850ea6f4a6e2b2207fec4d70b091fe/types_tqdm-4.70.0.20261122-py3-none-any.whl", hash = "sha256:a8e81a67368e5c03eb5e20dfbdd27162cfc0fcfbb0951a8a05357a895deeba74", size = 25406, upload-time = "2026-11-22T08:58:21.443Z" },
 ]
 
 [[package]]
