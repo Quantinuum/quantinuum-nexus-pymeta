@@ -1,1 +1,31 @@
 # Changelog
+
+## 26.2.0 (2026-12-07)
+
+
+### Features
+
+* add HUGR QIR and clarify pin check failures ([#55](https://github.com/Quantinuum/quantinuum-nexus-pymeta/issues/55)) ([c6cdf46](https://github.com/Quantinuum/quantinuum-nexus-pymeta/commit/c6cdf46c5cfebb8e04a2b20ae4663de1a2614ea7))
+* **deps:** update dependency guppyft to v0.7.1 (main) ([#62](https://github.com/Quantinuum/quantinuum-nexus-pymeta/issues/62)) ([9000319](https://github.com/Quantinuum/quantinuum-nexus-pymeta/commit/9000319a5b3e357f8ae073dd26dda66cdb9cebe5))
+* **deps:** update dependency hugr-qir to v0.4.1 (main) ([#68](https://github.com/Quantinuum/quantinuum-nexus-pymeta/issues/68)) ([214ac3c](https://github.com/Quantinuum/quantinuum-nexus-pymeta/commit/214ac3c3a04090a24301ab920fbcdff597e4706a))
+* **deps:** update dependency qnexus to v0.52.0 (main) ([#67](https://github.com/Quantinuum/quantinuum-nexus-pymeta/issues/67)) ([5bbecd7](https://github.com/Quantinuum/quantinuum-nexus-pymeta/commit/5bbecd77b93e7491712750fbaeb78dcab1a46155))
+* **deps:** update dependency tierkreis to v3.1.0 (main) ([#51](https://github.com/Quantinuum/quantinuum-nexus-pymeta/issues/51)) ([a71e488](https://github.com/Quantinuum/quantinuum-nexus-pymeta/commit/a71e488cd14b0927bc6d269e3e2cedea71e47713))
+* **deps:** update dependency zixy to v0.4.5 (main) ([#56](https://github.com/Quantinuum/quantinuum-nexus-pymeta/issues/56)) ([e7edcd2](https://github.com/Quantinuum/quantinuum-nexus-pymeta/commit/e7edcd2b2cb926667e9f0275207e0216754d2579))
+* **deps:** update quantinuum packages (main) ([#48](https://github.com/Quantinuum/quantinuum-nexus-pymeta/issues/48)) ([9a16fd1](https://github.com/Quantinuum/quantinuum-nexus-pymeta/commit/9a16fd141c4ecca422bfab8f61f2ce5a17d44be1))
+* **deps:** update Quantinuum packages for the next 26.2.0 RC ([#83](https://github.com/Quantinuum/quantinuum-nexus-pymeta/issues/83)) ([e8879db](https://github.com/Quantinuum/quantinuum-nexus-pymeta/commit/e8879db0ea35b19db4dfd582de2cc722fbe44426))
+* **deps:** update quantinuum packages to v1.2.3 (main) ([#52](https://github.com/Quantinuum/quantinuum-nexus-pymeta/issues/52)) ([e992a7a](https://github.com/Quantinuum/quantinuum-nexus-pymeta/commit/e992a7a3f9d620ec6336b37f6bd3c910136b8232))
+* **deps:** update quantinuum packages to v1.2.4 (main) ([#66](https://github.com/Quantinuum/quantinuum-nexus-pymeta/issues/66)) ([a4d8bfa](https://github.com/Quantinuum/quantinuum-nexus-pymeta/commit/a4d8bfabf79eeac9741989f20ab9751b2344986d))
+* Init tierkreis at 3.0.1 ([#50](https://github.com/Quantinuum/quantinuum-nexus-pymeta/issues/50)) ([41196bf](https://github.com/Quantinuum/quantinuum-nexus-pymeta/commit/41196bf4c370431d3658bc4b5abd203542b9a62b))
+* prepare release 26.2.0 ([#84](https://github.com/Quantinuum/quantinuum-nexus-pymeta/issues/84)) ([601c86b](https://github.com/Quantinuum/quantinuum-nexus-pymeta/commit/601c86b2a23d3024fa55b713555b8bc71e70df45))
+
+
+### Bug Fixes
+
+* support pip installation on Python 3.13 and 3.14 ([#78](https://github.com/Quantinuum/quantinuum-nexus-pymeta/issues/78)) ([f19b014](https://github.com/Quantinuum/quantinuum-nexus-pymeta/commit/f19b014c3587948e15e118167a64d3b5d0b0de5c))
+
+
+### Documentation
+
+* allow breaking supporting package updates in SDK patches ([#40](https://github.com/Quantinuum/quantinuum-nexus-pymeta/issues/40)) ([cc12d5c](https://github.com/Quantinuum/quantinuum-nexus-pymeta/commit/cc12d5c9abc1c4e881139434c01d34a5a1eab5f9))
+
+## Changelog
