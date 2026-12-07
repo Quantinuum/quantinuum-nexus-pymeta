@@ -4,7 +4,7 @@
     ".": {
       "release-type": "python",
       "versioning": "always-bump-patch",
-      "initial-version": "26.1.0",
+      "initial-version": "26.2.0",
       "include-component-in-tag": false,
       "extra-files": [
         {
@@ -17,5 +17,5 @@
       "force-tag-creation": true
     }
   },
-  "bootstrap-sha": "e64cf0d2c68c0ddf48760928827b3ec8cafaf0bb"
+  "bootstrap-sha": "6ac747d56374da8f03727a1299161dac732cd0da"
 }
