@@ -38,7 +38,7 @@ automation = ["ghapi==2.1.6"]
 # Tierkreis worker interfaces, used by the integration tests.
 integration = [
     "tkr-guppy-worker==0.3.0",
-    "tkr-nexus-worker==0.2.1",
+    "tkr-nexus-worker==3.1.1",
     "tkr-pytket-worker==0.2.1",
     "tkr-quantinuum-worker==3.1.1",
 ]
