@@ -1438,7 +1438,7 @@ integration = [
     { name = "tkr-guppy-worker", specifier = "==3.1.1" },
     { name = "tkr-nexus-worker", specifier = "==0.2.1" },
     { name = "tkr-pytket-worker", specifier = "==3.1.1" },
-    { name = "tkr-quantinuum-worker", specifier = "==0.3.0" },
+    { name = "tkr-quantinuum-worker", specifier = "==3.1.1" },
 ]
 
 [[package]]
@@ -1856,14 +1856,14 @@ wheels = [
 
 [[package]]
 name = "tkr-quantinuum-worker"
-version = "0.3.0"
+version = "3.1.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "tierkreis" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/96/81/fed582387549df26c32fe8ee570fde5fda7fe4e5f14200420ed91b29185c/tkr_quantinuum_worker-0.3.0.tar.gz", hash = "sha256:237ffd487b252e5ddbc09d978f6f67b395be8bcc9010bbd7fe89e3771e0972ed", size = 2157, upload-time = "2026-11-14T12:13:26.499Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/78/bd/0ef7e8b2932e5392f129fd4d44f554ac96098b573374595b0a36b101fbc4/tkr_quantinuum_worker-3.1.1.tar.gz", hash = "sha256:86c475fbf916d0a6100c9ad01387a16a2a4cac42151aef8e0423d7e8f78e18b4", size = 2182, upload-time = "2026-12-07T11:56:21.306Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/5f/10/8fa193eeff1512e192c52fcd90dca82ea132c2a40c388322f65e41c1a5e5/tkr_quantinuum_worker-0.3.0-py3-none-any.whl", hash = "sha256:45c84907908545fed4e605da22c708da54d1c035f360bf2a5b63baf5f4b9e2ad", size = 1546, upload-time = "2026-11-14T12:13:18.768Z" },
+    { url = "https://files.pythonhosted.org/packages/67/72/808f837b9d4a95b04dadc7036bfe4daabac79a98db15dc776cb433c70f98/tkr_quantinuum_worker-3.1.1-py3-none-any.whl", hash = "sha256:6cb683d05f688a7e05ebceebddfcfa51e1eda0b08a8dcdd79ca48e30cfcd3a36", size = 1545, upload-time = "2026-12-07T11:56:10.864Z" },
 ]
 
 [[package]]
