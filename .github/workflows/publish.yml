@@ -116,28 +116,20 @@ jobs:
   pypi:
     name: Publish to PyPI
     if: vars.PYPI_PUBLISH_ENABLED == 'true' && needs.publish.outputs.artifact_id != ''
-    needs: [verify, publish]
+    needs: publish
     runs-on: ubuntu-latest
     environment: pypi
     permissions:
       contents: read
       id-token: write
     steps:
-      - uses: actions/checkout@v7
-        with:
-          ref: ${{ needs.verify.outputs.sha }}
-          persist-credentials: false
-      - uses: actions/setup-python@v7
-        with:
-          python-version: '3.12'
-      - uses: astral-sh/setup-uv@v10.3.3
-        with:
-          version: '0.13.5'
       - name: Download the verified build distributions
         uses: actions/download-artifact@v8
         with:
           artifact-ids: ${{ needs.publish.outputs.artifact_id }}
           path: dist
           digest-mismatch: error
-      - name: Publish using PyPI trusted publishing
-        run: uv publish --trusted-publishing always --check-url https://pypi.org/simple
+      - name: Publish with trusted publishing and attestations
+        uses: pypa/gh-action-pypi-publish@v1.14.3
+        with:
+          packages-dir: dist

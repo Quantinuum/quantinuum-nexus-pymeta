@@ -223,7 +223,8 @@ pushed; release automation additionally requires the `HUGRBOT_PAT` repository se
    `true`. The build job preserves the wheel and source distribution in an
    immutable workflow artifact. The optional PyPI job downloads it by its
    exact ID, requires a matching integrity digest, and uploads those same
-   files using OIDC. No PyPI API token is required.
+   files using OIDC with `pypa/gh-action-pypi-publish`, which also uploads PEP
+   740 provenance attestations. No PyPI API token is required.
 
 To publish an existing GitHub release to PyPI after enabling the variable,
 rerun **Validate and publish** with that release tag. For an RC, also
