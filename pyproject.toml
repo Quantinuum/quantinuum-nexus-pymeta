@@ -40,7 +40,7 @@ integration = [
     "tkr-guppy-worker==0.3.0",
     "tkr-nexus-worker==0.2.1",
     "tkr-pytket-worker==0.2.1",
-    "tkr-quantinuum-worker==0.3.0",
+    "tkr-quantinuum-worker==3.1.1",
 ]
 dev = [
     {include-group = "automation"},
