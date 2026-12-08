@@ -1,5 +1,12 @@
 # Changelog
 
+## [26.1.5](https://github.com/Quantinuum/quantinuum-nexus-pymeta/compare/v26.1.4...v26.1.5) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** update dependency selene-hugr-qis-compiler to v0.5.4 ([#98](https://github.com/Quantinuum/quantinuum-nexus-pymeta/issues/98)) ([2c76709](https://github.com/Quantinuum/quantinuum-nexus-pymeta/commit/2c76709c994ee106a7da48bdf4c7c85ff5c95c95))
+
 ## [26.1.4](https://github.com/Quantinuum/quantinuum-nexus-pymeta/compare/v26.1.3...v26.1.4) (2026-12-05)
 
 
