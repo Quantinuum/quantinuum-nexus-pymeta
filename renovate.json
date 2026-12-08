@@ -108,6 +108,13 @@
       "matchUpdateTypes": ["minor"],
       "matchCurrentVersion": "<1.0.0",
       "enabled": false
+    },
+    {
+      "description": "Guppy minor updates are reserved for the next series.",
+      "matchPackageNames": ["guppylang", "guppylang-internals"],
+      "matchBaseBranches": ["/^release\\//"],
+      "matchUpdateTypes": ["minor"],
+      "enabled": false
     }
   ]
 }

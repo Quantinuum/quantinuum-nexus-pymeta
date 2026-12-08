@@ -62,7 +62,7 @@ Renovate updates `uv.lock` with the same uv version CI uses.
 | `main` | All updates, including major and pre-1.0 minor, in one `feat(deps):` group | Automatic |
 | `release/*` | Patch updates, in one `fix(deps):` group | Automatic |
 | `release/*` | Minor updates of packages at 1.0 or later, in one `fix(deps):` group | Review |
-| `release/*` | Major updates, and minor updates below 1.0 | Not proposed |
+| `release/*` | Major updates, minor updates below 1.0, and minor updates of `guppylang` and `guppylang-internals` | Not proposed |
 
 Development tools and build requirements are grouped as `chore(deps):` on every
 branch and require review; they never trigger a release. GitHub Actions updates

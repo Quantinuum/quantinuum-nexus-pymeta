@@ -171,8 +171,9 @@ notes and validate your application before moving to a new series.
 Patch releases within a series are intended to preserve compatibility. Automated
 dependency updates propose eligible Quantinuum package updates for stable
 series: minor and patch updates for packages at version 1.0 or later, and patch
-updates only for packages below 1.0. Major updates and pre-1.0 minor updates are
-reserved for the upcoming series. Not every dependency update produces a new SDK
+updates only for packages below 1.0 and for `guppylang` and
+`guppylang-internals`. Major updates, pre-1.0 minor updates, and Guppy minor
+updates are reserved for the upcoming series. Not every dependency update produces a new SDK
 release immediately.
 
 [Supporting packages](#supporting-packages) are an exception. A component's
