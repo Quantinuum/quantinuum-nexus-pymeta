@@ -23,7 +23,7 @@ dependencies = [
     "qwasm==1.0.1",
     "selene-core==0.3.4",
     "selene-formats==0.2.0",
-    "selene-hugr-qis-compiler==0.5.3",
+    "selene-hugr-qis-compiler==0.5.4",
     "tket==0.15.18",
     "tket-eccs==0.6.0",
     "tket-exts==0.14.4",
