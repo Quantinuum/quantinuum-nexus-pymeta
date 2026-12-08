@@ -1436,7 +1436,7 @@ dev = [
 ]
 integration = [
     { name = "tkr-guppy-worker", specifier = "==3.1.1" },
-    { name = "tkr-nexus-worker", specifier = "==0.2.1" },
+    { name = "tkr-nexus-worker", specifier = "==3.1.1" },
     { name = "tkr-pytket-worker", specifier = "==3.1.1" },
     { name = "tkr-quantinuum-worker", specifier = "==0.3.0" },
 ]
@@ -1832,14 +1832,14 @@ wheels = [
 
 [[package]]
 name = "tkr-nexus-worker"
-version = "0.2.1"
+version = "3.1.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "tierkreis" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/84/a1/6399541bede7053644b56b2dccce916763f72a8b76fa8a70f954f3cbde35/tkr_nexus_worker-0.2.1.tar.gz", hash = "sha256:f3e4c5a9390d1ab70cbffd0ec23f508ea2df2295b0a2ab03effa6e0422f2ae39", size = 2437, upload-time = "2026-11-06T15:29:35.864Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e2/2a/9077811608d47bd52688bdb0dbd04fd2cd6b87b7236e1b722851ae737c02/tkr_nexus_worker-3.1.1.tar.gz", hash = "sha256:1774b84152c3a0cb2a61261d27ea8b4ab394d9bca0884884dc9d911f44b570c8", size = 2461, upload-time = "2026-12-07T11:56:17.724Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/4f/e2/c9d20d28e83cd9b7612ea0de77b1ba6d18a0227a573b3170c8c468ad1e55/tkr_nexus_worker-0.2.1-py3-none-any.whl", hash = "sha256:d8424ea41ecb9e1b108bcd87bf55524859913941c4fbd458f40d1a5ec1c6f674", size = 1750, upload-time = "2026-11-06T15:29:27.949Z" },
+    { url = "https://files.pythonhosted.org/packages/9b/70/b09dd17a48621b6af560289b8d3dcee2a02c7f6a7f8944c96fa90329ef78/tkr_nexus_worker-3.1.1-py3-none-any.whl", hash = "sha256:5014a4c6ace49bfbb25b37942df5c057f40a3ef13f13a434bf02b205343a2343", size = 1749, upload-time = "2026-12-07T11:56:06.479Z" },
 ]
 
 [[package]]
