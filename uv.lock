@@ -1435,7 +1435,7 @@ dev = [
     { name = "ruff", specifier = "==0.17.6" },
 ]
 integration = [
-    { name = "tkr-guppy-worker", specifier = "==0.3.0" },
+    { name = "tkr-guppy-worker", specifier = "==3.1.1" },
     { name = "tkr-nexus-worker", specifier = "==3.1.1" },
     { name = "tkr-pytket-worker", specifier = "==0.2.1" },
     { name = "tkr-quantinuum-worker", specifier = "==3.1.1" },
@@ -1820,14 +1820,14 @@ wheels = [
 
 [[package]]
 name = "tkr-guppy-worker"
-version = "0.3.0"
+version = "3.1.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "tierkreis" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/24/85/010fd22f8c18c45a7b98a6f3463ad23ff2fbfad80b43973d4fd5131778fd/tkr_guppy_worker-0.3.0.tar.gz", hash = "sha256:efabaab1f6f0f8225196f3182caf1364b5aaf205e01966bef8f5d99a69fbe88f", size = 2328, upload-time = "2026-11-14T12:13:22.849Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a3/dc/98caddb710465e37469913dc8132d8c3b09d008849fef8636bb9298e36db/tkr_guppy_worker-3.1.1.tar.gz", hash = "sha256:5ea29958bd22b96a6d0a737d583066795aa4c187238ad7d2ac10ff29489b067a", size = 2353, upload-time = "2026-12-07T11:56:14.604Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/6b/3e/e81740d43d4a9eda071d9caac8f520446fa0567b7ebeead3c1d6cf98ebe7/tkr_guppy_worker-0.3.0-py3-none-any.whl", hash = "sha256:3ca41622b5e3f4269dda9faea36a164d9a4aa96392ede1ca7c90a4663e784afc", size = 1631, upload-time = "2026-11-14T12:13:13.132Z" },
+    { url = "https://files.pythonhosted.org/packages/88/81/f7901427fb5e3a0447751e0164cbec018f08cc9796fb2e056c471faf1162/tkr_guppy_worker-3.1.1-py3-none-any.whl", hash = "sha256:a1b0702766c2fc609c859f9ac1eda4346215e5689029011ba90ac8fa911cacae", size = 1631, upload-time = "2026-12-07T11:56:01.755Z" },
 ]
 
 [[package]]
