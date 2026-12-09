@@ -30,7 +30,7 @@ dependencies = [
     "tket==0.15.18",
     "tket-eccs==0.6.0",
     "tket-exts==0.14.4",
-    "zixy==0.4.5",
+    "zixy==0.4.6",
 ]
 
 [dependency-groups]
