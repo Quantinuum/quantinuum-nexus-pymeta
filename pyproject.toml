@@ -17,7 +17,7 @@ dependencies = [
     "pytket==2.18.5",
     "qnexus==0.52.0",
     "tierkreis==3.2.0",
-    "hugr-qir==0.4.1",
+    "hugr-qir==0.4.2",
     # Supporting Quantinuum packages required by the components
     "guppylang-internals==1.2.5",
     "hugr==0.18.9",

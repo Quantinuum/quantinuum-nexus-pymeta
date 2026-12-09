@@ -392,7 +392,7 @@ wheels = [
 
 [[package]]
 name = "hugr-qir"
-version = "0.4.1"
+version = "0.4.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "click" },
@@ -402,12 +402,13 @@ dependencies = [
     { name = "pytket" },
     { name = "quantinuum-qircheck" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/2e/e9/0c7bfc6ec9625038ac3d320fdb105fa2735740a6443f6241cf8045910607/hugr_qir-0.4.1.tar.gz", hash = "sha256:4d20c1318a06930418ee9d465cec42db3bc7d4495a367f1f122facf500341f9b", size = 1619831, upload-time = "2026-12-01T06:36:11.853Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/60/c7/f00d86d6c05f6c9fcd9e0475ad5a6f463ac7728583d7062192b5d0f6dd44/hugr_qir-0.4.2.tar.gz", hash = "sha256:0d43f32018dd86f9fc002f207a24ee5e2952d8d4d4c9678b7d4df4004ab041e4", size = 1678607, upload-time = "2026-12-09T16:36:52.737Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/5a/ba/8af3b6f5311629a982203a4ef0f9e9e1aba38ad38362ae355a38eaca10d1/hugr_qir-0.4.1-cp310-abi3-macosx_13_0_arm64.whl", hash = "sha256:818f2ae6e933db819e5e46474a7ec1a2f9d355fdd758165b010df6a9b16b5550", size = 25253933, upload-time = "2026-12-01T06:36:09.603Z" },
-    { url = "https://files.pythonhosted.org/packages/4c/de/cb0f177e4999079f531f9aebdd6f8c5522862f8bc019121356e4a480d938/hugr_qir-0.4.1-cp310-abi3-macosx_13_0_x86_64.whl", hash = "sha256:37070ea9fc3def75e11eb875b35b31dcaa0bc912696152a87132f67d594b4718", size = 26774908, upload-time = "2026-12-01T06:36:05.317Z" },
-    { url = "https://files.pythonhosted.org/packages/05/ed/b0d0c4fb494f9e80fbafc19942cfad8d0bb0c7f50ab72dab9e565f56c61d/hugr_qir-0.4.1-cp310-abi3-manylinux_2_34_x86_64.whl", hash = "sha256:e83b2817ed7d9f7f838e22551a28acfb997b88285eb2835163f488aab4ad5c19", size = 35349092, upload-time = "2026-12-01T06:36:13.832Z" },
-    { url = "https://files.pythonhosted.org/packages/f3/63/27e21c875a4e8c9603bacc00e04814cd6368d975c8924d205ab5b063fc98/hugr_qir-0.4.1-cp310-abi3-win_amd64.whl", hash = "sha256:1cdeb36eb4c04de15951bd7644458531cb0e5b7d2f35ad4e2ec6b559f2f6cb39", size = 25097527, upload-time = "2026-12-01T06:36:16.945Z" },
+    { url = "https://files.pythonhosted.org/packages/be/76/e872fc85fe74c50832d8e9e35347503301f5521ad387a21d045cee70b20a/hugr_qir-0.4.2-cp310-abi3-macosx_13_0_arm64.whl", hash = "sha256:492e02040157cd84fbc38d4bf782a1d49f2ac62b1f2f662f82381d4faedce3e8", size = 25505857, upload-time = "2026-12-09T16:36:49.737Z" },
+    { url = "https://files.pythonhosted.org/packages/e0/c9/eff540bf80e4d486d4379db85096de87e9a1be02fcfb602ef213f57fac7b/hugr_qir-0.4.2-cp310-abi3-macosx_13_0_x86_64.whl", hash = "sha256:b2bbe1e3d4569fa6c6c21193448e7652fc727ae83611de896cc65a34f23ff47f", size = 27048162, upload-time = "2026-12-09T16:36:46.477Z" },
+    { url = "https://files.pythonhosted.org/packages/37/21/02ffc22a5726879ad0a9f48b9d91624f9fa0b2b2bc25ae071bff0b7e4fef/hugr_qir-0.4.2-cp310-abi3-manylinux_2_34_aarch64.whl", hash = "sha256:a29685b8703175a8a2853d334524f09bbcbf08bd36b0a4a2fa09f838791fe22f", size = 34732338, upload-time = "2026-12-09T16:36:55.547Z" },
+    { url = "https://files.pythonhosted.org/packages/60/26/58614ab17760abc95bbc15f4a0c31b0b78b425e3048aa4804e90deb9338d/hugr_qir-0.4.2-cp310-abi3-manylinux_2_34_x86_64.whl", hash = "sha256:c20c3c80fca4e0c4a183ac6b046750956916c93ad0a2a1e567c120d327f52bff", size = 35717948, upload-time = "2026-12-09T16:36:59.073Z" },
+    { url = "https://files.pythonhosted.org/packages/16/7b/f4cd642464716b21eadd68569bb381d34afbe688ea96839ed7316cc98757/hugr_qir-0.4.2-cp310-abi3-win_amd64.whl", hash = "sha256:682ff2b706786c8b8de881dbc860f2a3b81a32059146af75c0de45e9435f02c6", size = 25357858, upload-time = "2026-12-09T16:37:02.848Z" },
 ]
 
 [[package]]
@@ -1408,7 +1409,7 @@ requires-dist = [
     { name = "guppylang", specifier = "==1.2.5" },
     { name = "guppylang-internals", specifier = "==1.2.5" },
     { name = "hugr", specifier = "==0.18.9" },
-    { name = "hugr-qir", specifier = "==0.4.1" },
+    { name = "hugr-qir", specifier = "==0.4.2" },
     { name = "pytket", specifier = "==2.18.5" },
     { name = "qnexus", specifier = "==0.52.0" },
     { name = "quantinuum-qircheck", specifier = "==0.9.1" },
