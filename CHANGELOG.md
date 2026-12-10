@@ -1,5 +1,12 @@
 # Changelog
 
+## [26.2.3](https://github.com/Quantinuum/quantinuum-nexus-pymeta/compare/v26.2.2...v26.2.3) (2026-12-10)
+
+
+### Bug Fixes
+
+* publish PyPI attestations with gh-action-pypi-publish (26.2) ([#110](https://github.com/Quantinuum/quantinuum-nexus-pymeta/issues/110)) ([3f7e8cf](https://github.com/Quantinuum/quantinuum-nexus-pymeta/commit/3f7e8cf015a085855eacd0522231f6e5efa8361c))
+
 ## [26.2.2](https://github.com/Quantinuum/quantinuum-nexus-pymeta/compare/v26.2.1...v26.2.2) (2026-12-09)
 
 
