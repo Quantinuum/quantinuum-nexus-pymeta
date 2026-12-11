@@ -34,7 +34,7 @@ dependencies = [
 ]
 
 [dependency-groups]
-automation = ["ghapi==2.1.6"]
+automation = ["ghapi==2.1.7"]
 # Tierkreis worker interfaces, used by the integration tests.
 integration = [
     "tkr-guppy-worker==3.1.1",
