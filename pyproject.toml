@@ -31,7 +31,7 @@ dependencies = [
 ]
 
 [dependency-groups]
-automation = ["ghapi==2.1.6"]
+automation = ["ghapi==2.1.7"]
 dev = [
     {include-group = "automation"},
     "pytest==9.2.0",
