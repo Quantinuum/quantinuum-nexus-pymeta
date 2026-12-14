@@ -1,5 +1,12 @@
 # Changelog
 
+## [26.2.5](https://github.com/Quantinuum/quantinuum-nexus-pymeta/compare/v26.2.4...v26.2.5) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** update dependency quantinuum-schemas to v8.1.3 ([#128](https://github.com/Quantinuum/quantinuum-nexus-pymeta/issues/128)) ([85343c4](https://github.com/Quantinuum/quantinuum-nexus-pymeta/commit/85343c42c5e957151703a1dbd4f38fac92326775))
+
 ## [26.2.4](https://github.com/Quantinuum/quantinuum-nexus-pymeta/compare/v26.2.3...v26.2.4) (2026-12-14)
 
 
