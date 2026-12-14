@@ -1,5 +1,12 @@
 # Changelog
 
+## [26.1.8](https://github.com/Quantinuum/quantinuum-nexus-pymeta/compare/v26.1.7...v26.1.8) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** update quantinuum patch updates ([#130](https://github.com/Quantinuum/quantinuum-nexus-pymeta/issues/130)) ([6c4c06a](https://github.com/Quantinuum/quantinuum-nexus-pymeta/commit/6c4c06aa76073e45f71826ba4419578d71af3eb2))
+
 ## [26.1.7](https://github.com/Quantinuum/quantinuum-nexus-pymeta/compare/v26.1.6...v26.1.7) (2026-12-10)
 
 
