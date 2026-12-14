@@ -1,5 +1,12 @@
 # Changelog
 
+## [26.2.4](https://github.com/Quantinuum/quantinuum-nexus-pymeta/compare/v26.2.3...v26.2.4) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** update dependency selene-formats to v0.2.1 ([#125](https://github.com/Quantinuum/quantinuum-nexus-pymeta/issues/125)) ([ea745ca](https://github.com/Quantinuum/quantinuum-nexus-pymeta/commit/ea745ca14db898391fac22b5e82a9f9a52c7dbf7))
+
 ## [26.2.3](https://github.com/Quantinuum/quantinuum-nexus-pymeta/compare/v26.2.2...v26.2.3) (2026-12-10)
 
 
