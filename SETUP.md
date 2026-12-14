@@ -10,7 +10,7 @@ CI uses uv 0.13.10. `uv.toml` requires uv 0.12.22 or later, the first version
 that writes `uv.lock` in its current format, so older versions fail before
 running.
 
-Install Python, uv 0.13.14, `just`, and Git, then run:
+Install Python, uv 0.13.15, `just`, and Git, then run:
 
 ```sh
 just setup                 # Install pinned dev tools and activate commit hooks
