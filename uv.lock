@@ -1416,7 +1416,7 @@ requires-dist = [
     { name = "quantinuum-schemas", specifier = "==8.1.1" },
     { name = "qwasm", specifier = "==1.0.1" },
     { name = "selene-core", specifier = "==0.3.4" },
-    { name = "selene-formats", specifier = "==0.2.0" },
+    { name = "selene-formats", specifier = "==0.2.1" },
     { name = "selene-hugr-qis-compiler", specifier = "==0.5.4" },
     { name = "selene-sim", specifier = "==0.3.8" },
     { name = "tierkreis", specifier = "==3.2.0" },
@@ -1609,16 +1609,16 @@ wheels = [
 
 [[package]]
 name = "selene-formats"
-version = "0.2.0"
+version = "0.2.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "msgpack" },
     { name = "pydantic" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/fd/8d/bf0168b00a0deb37d8f715a29f55e90c82ca67d4d3ec62e913a68e749967/selene_formats-0.2.0.tar.gz", hash = "sha256:3ea209aeac9f79859ee253cc226e91dda68cc712df17840c1d17c5b0fa289d06", size = 58489, upload-time = "2026-11-13T11:36:23.45Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/36/b8/b14b83d1c7b1979aa7f43915917a28b3d4adbd5bf03ee5922c2afa30eb0e/selene_formats-0.2.1.tar.gz", hash = "sha256:7a6baefa9ce7b673a54d87f2fc5c1394577ad2ac6d2960bbf0b06d0372d5e7d1", size = 59110, upload-time = "2026-12-14T10:54:48.679Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/5b/3d/715a44a4f8aeccc89d0a83e4ed4ae67f1f2205399cea47bb6447324cc6c0/selene_formats-0.2.0-py3-none-any.whl", hash = "sha256:2a689d0d0919622efbff6948e18cb57c7294d0367d122ff164b02bada5a49220", size = 15396, upload-time = "2026-11-13T11:36:22.096Z" },
+    { url = "https://files.pythonhosted.org/packages/c6/68/ba1e6ca11bd4769ae3d036186ab9d1b9a4b11972e0cdbfe642f683876fb8/selene_formats-0.2.1-py3-none-any.whl", hash = "sha256:c1f8b5d32851915d87beeb122d8b0d5276a0e5e830c52770f6d5ebb96203734c", size = 15397, upload-time = "2026-12-14T10:54:47.757Z" },
 ]
 
 [[package]]
