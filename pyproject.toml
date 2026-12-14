@@ -25,7 +25,7 @@ dependencies = [
     "quantinuum-schemas==8.1.1",
     "qwasm==1.0.1",
     "selene-core==0.3.4",
-    "selene-formats==0.2.0",
+    "selene-formats==0.2.1",
     "selene-hugr-qis-compiler==0.5.4",
     "tket==0.15.18",
     "tket-eccs==0.6.0",
