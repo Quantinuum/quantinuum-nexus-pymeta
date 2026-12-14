@@ -22,7 +22,7 @@ dependencies = [
     "guppylang-internals==1.3.0",
     "hugr==0.18.9",
     "quantinuum-qircheck==0.9.1",
-    "quantinuum-schemas==8.1.1",
+    "quantinuum-schemas==8.1.3",
     "qwasm==1.0.1",
     "selene-core==0.3.4",
     "selene-formats==0.2.1",
