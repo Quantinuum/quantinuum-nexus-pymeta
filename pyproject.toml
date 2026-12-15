@@ -20,7 +20,7 @@ dependencies = [
     "hugr-qir==0.4.2",
     # Supporting Quantinuum packages required by the components
     "guppylang-internals==1.2.5",
-    "hugr==0.18.9",
+    "hugr==0.18.10",
     "quantinuum-qircheck==0.9.1",
     "quantinuum-schemas==8.1.3",
     "qwasm==1.0.1",
