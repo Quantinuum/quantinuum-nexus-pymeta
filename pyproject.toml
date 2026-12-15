@@ -18,7 +18,7 @@ dependencies = [
     "qnexus==0.51.4",
     # Supporting Quantinuum packages required by the components
     "guppylang-internals==1.1.5",
-    "hugr==0.18.9",
+    "hugr==0.18.10",
     "quantinuum-schemas==8.1.3",
     "qwasm==1.0.1",
     "selene-core==0.3.4",
