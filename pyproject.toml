@@ -14,7 +14,7 @@ dependencies = [
     "guppyft==0.7.2",
     "guppyalgos==0.2.0",
     "selene-sim==0.3.8",
-    "pytket==2.18.5",
+    "pytket==2.18.6",
     "qnexus==0.52.0",
     "tierkreis==3.2.0",
     "hugr-qir==0.4.2",
