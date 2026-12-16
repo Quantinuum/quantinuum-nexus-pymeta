@@ -1259,7 +1259,7 @@ wheels = [
 
 [[package]]
 name = "pytket"
-version = "2.18.5"
+version = "2.18.6"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "graphviz" },
@@ -1273,11 +1273,11 @@ dependencies = [
     { name = "typing-extensions" },
 ]
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ff/57/40f1349b31217a98f259891e306e207db2458a408f8739a350f05b138833/pytket-2.18.5-cp312-abi3-macosx_14_0_arm64.whl", hash = "sha256:01417bc687030547e6e170d09d8b611fa79336dd0a6fc60ad345e6730484817f", size = 5724134, upload-time = "2026-10-08T10:09:57.647Z" },
-    { url = "https://files.pythonhosted.org/packages/6f/6a/9db1b152ef8726fbbc096188df8c24f95eb389b69eb2e46cc833d76efdaa/pytket-2.18.5-cp312-abi3-macosx_15_0_x86_64.whl", hash = "sha256:bb16b351f706b67fc5d457c8f738eb8ecce7dc70ad4fa0dd4344ea5b61445439", size = 6366190, upload-time = "2026-10-08T10:09:59.647Z" },
-    { url = "https://files.pythonhosted.org/packages/69/8b/e8e340bcbc21c306c250ecf2f759fdbfa44f9a5748e832e5f0f4bc965e8f/pytket-2.18.5-cp312-abi3-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:da0392a3dbaa585dec2f8cc1f8297b203580dccee00ba3d52548a283f650cb5e", size = 7731088, upload-time = "2026-10-08T10:10:01.641Z" },
-    { url = "https://files.pythonhosted.org/packages/a6/a4/d5d1dd144b655f7b2c0604f94d05bbde082943e27f5db4e3220d4dcf2d0c/pytket-2.18.5-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:a388d5dc0ee685f2fce913daa350539403d1d1d301839485d5d92bde0f9c2261", size = 8467219, upload-time = "2026-10-08T10:10:03.904Z" },
-    { url = "https://files.pythonhosted.org/packages/13/8a/d166b5db8e1a32e841b2bfb3090e3f729a3d22073388308e48ee66a8612c/pytket-2.18.5-cp312-abi3-win_amd64.whl", hash = "sha256:f2e305c503fdbd8ffbad49adf2a209c0a9d600edc50176ea318aecb6b389f26a", size = 8558955, upload-time = "2026-10-08T10:10:06.451Z" },
+    { url = "https://files.pythonhosted.org/packages/09/75/e6b478954ffd41a17b8b8b51db9957274f63c443941b35e555926d1404e5/pytket-2.18.6-cp312-abi3-macosx_14_0_arm64.whl", hash = "sha256:be1fd14255d64c670218767adc14c4ed74f10afda5b24aae941fe7c9bcc94890", size = 5677633, upload-time = "2026-12-16T15:42:30.484Z" },
+    { url = "https://files.pythonhosted.org/packages/ee/0a/ced227cabf144a735daf16e51843bc8cdfba88aba773a985d08a594d405f/pytket-2.18.6-cp312-abi3-macosx_15_0_x86_64.whl", hash = "sha256:701288e7a810c3d24b5e391380d48fce044a82bb1926dd47999e8bcd9727dcd9", size = 6317052, upload-time = "2026-12-16T15:42:32.162Z" },
+    { url = "https://files.pythonhosted.org/packages/a7/d8/d3846415cc5c79b28ff84f9418556e750476b3e5963fca665d35ccf6bbb1/pytket-2.18.6-cp312-abi3-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:25d1b0debc4fca4f5880026a9bf6d9e9a9eaa16777063b9d6cc8e979e733d4a6", size = 7743164, upload-time = "2026-12-16T15:42:34.329Z" },
+    { url = "https://files.pythonhosted.org/packages/02/85/5bfdf947ec3ea4a74e873b3d6475a251fc25fc022b09cdb4183a872daac5/pytket-2.18.6-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:ebaefab2d02040e0e40487193f1f1cf1a8bfd8eea942c13690c2a88c26be0d40", size = 8476810, upload-time = "2026-12-16T15:42:36.621Z" },
+    { url = "https://files.pythonhosted.org/packages/fc/e0/bbb809519aff88d04c49d1490d4032c61108a5c28217e817b120d5f36ae8/pytket-2.18.6-cp312-abi3-win_amd64.whl", hash = "sha256:217390e3ed44c1091f05d47c86ba70140a35d3add3787721a866babb5674fa14", size = 8565134, upload-time = "2026-12-16T15:42:38.628Z" },
 ]
 
 [[package]]
@@ -1413,7 +1413,7 @@ requires-dist = [
     { name = "guppylang-internals", specifier = "==1.2.5" },
     { name = "hugr", specifier = "==0.18.10" },
     { name = "hugr-qir", specifier = "==0.4.2" },
-    { name = "pytket", specifier = "==2.18.5" },
+    { name = "pytket", specifier = "==2.18.6" },
     { name = "qnexus", specifier = "==0.52.0" },
     { name = "quantinuum-qircheck", specifier = "==0.9.1" },
     { name = "quantinuum-schemas", specifier = "==8.1.3" },
