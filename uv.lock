@@ -1362,7 +1362,7 @@ wheels = [
 
 [[package]]
 name = "quantinuum-nexus"
-version = "26.2.6"
+version = "26.2.7"
 source = { editable = "." }
 dependencies = [
     { name = "guppyalgos" },
