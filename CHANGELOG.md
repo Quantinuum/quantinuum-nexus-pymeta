@@ -1,5 +1,12 @@
 # Changelog
 
+## [26.2.6](https://github.com/Quantinuum/quantinuum-nexus-pymeta/compare/v26.2.5...v26.2.6) (2026-12-15)
+
+
+### Bug Fixes
+
+* **deps:** update dependency hugr to v0.18.10 ([#133](https://github.com/Quantinuum/quantinuum-nexus-pymeta/issues/133)) ([0c96623](https://github.com/Quantinuum/quantinuum-nexus-pymeta/commit/0c96623af4de746a92f3764ecf080a0125e9cd27))
+
 ## [26.2.5](https://github.com/Quantinuum/quantinuum-nexus-pymeta/compare/v26.2.4...v26.2.5) (2026-12-14)
 
 
