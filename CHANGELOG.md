@@ -1,5 +1,12 @@
 # Changelog
 
+## [26.1.10](https://github.com/Quantinuum/quantinuum-nexus-pymeta/compare/v26.1.9...v26.1.10) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** update dependency pytket to v2.18.6 ([#141](https://github.com/Quantinuum/quantinuum-nexus-pymeta/issues/141)) ([05dee1d](https://github.com/Quantinuum/quantinuum-nexus-pymeta/commit/05dee1d2a15662010fc08c94a196bb94f80b4ab6))
+
 ## [26.1.9](https://github.com/Quantinuum/quantinuum-nexus-pymeta/compare/v26.1.8...v26.1.9) (2026-12-15)
 
 
