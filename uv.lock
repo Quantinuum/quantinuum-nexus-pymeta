@@ -119,16 +119,16 @@ wheels = [
 
 [[package]]
 name = "ghapi"
-version = "2.1.10"
+version = "2.1.11"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "fastcore" },
     { name = "fastspec" },
     { name = "fasttransport" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ec/8b/349d02ab17299920e10c1066c26168073d89649f4c5d3262ed1db1a064aa/ghapi-2.1.10.tar.gz", hash = "sha256:c5006ecd156a79e47293576682c36bdc8d3525c90b53e983e92d4a2948cd399d", size = 407766, upload-time = "2026-12-21T05:08:20.436Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/88/fe/bc4858e3ed415dd90c458cb2fa7e1c7b2aab562bd002ea83489dfbeb63b3/ghapi-2.1.11.tar.gz", hash = "sha256:8cf112f75b473b26c8367188bbd8f0db117206b20ea87b11a4b2983e8296e8d8", size = 407854, upload-time = "2026-12-21T19:28:12.973Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b1/9f/9302b6630dde432ab6cf877730cf2e238603c97db4ad3e7d544054407331/ghapi-2.1.10-py3-none-any.whl", hash = "sha256:f47002eacfd610f4f811c9b08782f37d661f8e7bc2af34ef41b45edac920debc", size = 409090, upload-time = "2026-12-21T05:08:16.637Z" },
+    { url = "https://files.pythonhosted.org/packages/bb/69/4b5fcc6ced33b0336fd54a5f658f0d1a9f4281ff38e2a153240970bb963d/ghapi-2.1.11-py3-none-any.whl", hash = "sha256:098a5729002ac70c86105b54f3118406a98e4f9f873412e6c8416e559baa36b2", size = 409195, upload-time = "2026-12-21T19:28:08.627Z" },
 ]
 
 [[package]]
@@ -1208,9 +1208,9 @@ requires-dist = [
 ]
 
 [package.metadata.requires-dev]
-automation = [{ name = "ghapi", specifier = "==2.1.10" }]
+automation = [{ name = "ghapi", specifier = "==2.1.11" }]
 dev = [
-    { name = "ghapi", specifier = "==2.1.10" },
+    { name = "ghapi", specifier = "==2.1.11" },
     { name = "pre-commit", specifier = "==4.7.0" },
     { name = "pre-commit-hooks", specifier = "==6.0.0" },
     { name = "pytest", specifier = "==9.2.0" },
